@@ -1,7 +1,7 @@
 {
   "name": "inflation-monthly",
   "title": "Monthly Inflation by Country: Consumer Prices in 191 Economies since 1990",
-  "description": "Year-on-year consumer price inflation for 191 economies, every month from as early as 1990 to late 2026, with each country's latest rate and a monthly summary of how many countries have inflation above 10%. Inflation turned up in 2026: the median rate across reporting countries rose from 2.6% in January to 3.8% in May, and the number of countries above 10% went from 14 to 23. The peak was July 2022, when 75 countries had double-digit inflation. From the International Monetary Fund.",
+  "description": "Inflation turned up in 2026: the median rate across reporting countries rose from 2.6% in January to 3.8% in May, and the number of countries above 10% went from 14 to 23; the peak was July 2022, when 75 countries had double-digit inflation. Year-on-year consumer price inflation for 191 economies, every month from as early as 1990 to late 2026, with each country's latest rate and a monthly count of countries above 10%, from the International Monetary Fund.",
   "status": "structured",
   "version": "2026.12.0",
   "keywords": [
@@ -174,7 +174,7 @@
         "mark": {
           "type": "line",
           "strokeWidth": 2,
-          "color": "#b91c1c"
+          "color": "#111827"
         },
         "encoding": {
           "x": {
