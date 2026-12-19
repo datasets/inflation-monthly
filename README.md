@@ -1,0 +1,25 @@
+Inflation is rising again around the world. Across 160 countries with figures for every month of 2026, the median rate went from 2.7% in January to 3.8% in May, and the number of countries with inflation above 10% went from 14 to 23. That is still far from July 2022, when 75 countries had double-digit inflation. This dataset gives year-on-year consumer price inflation for 191 economies every month from as early as 1990, each country's latest rate, and a monthly count of countries above 10%, from the International Monetary Fund.
+
+## What stands out
+
+- **2026 has reversed the post-2022 fall.** Between March and September 2026 inflation rose in the US (3.3% to 3.7%), Germany (2.7% to 3.3%) and India (3.4% to 5.5%); Pakistan's reached 11% in June.
+- **Venezuela has the highest rate**, 377% in October 2026, followed by South Sudan (134%, May 2025, its latest figure) and Iran (89%).
+- **Double-digit inflation was rarest in early 2014**, when 10 of 185 countries had it.
+
+## Data
+
+- `data/monthly.csv`: one row per country and month (about 53,000 rows): headline consumer price inflation, percentage change on the same month a year earlier.
+- `data/latest.csv`: each country's latest month and rate, highest first.
+- `data/summary.csv`: for each month from January 2011, how many countries reported, how many had inflation above 10%, and the median rate. Months with fewer than 150 countries reporting are left out, so the mix of countries stays comparable.
+
+Countries report with different delays, so the latest months cover fewer countries: at the time of writing about 160 have figures for June 2026 and 125 for September. Some countries' series stop years ago (Syria in 2019, Yemen in 2015). Figures are as published by the IMF, which collects them from national statistics offices; definitions and coverage of consumer price indices differ between countries.
+
+## Source and licence
+
+International Monetary Fund, [Consumer Price Index (CPI) dataset](https://data.imf.org/en/datasets/IMF.STA:CPI), headline CPI, year-on-year change, monthly, from the IMF's data API. Our changes: periods reformatted (YYYY-MM), values rounded to two decimals, country names from the IMF codelist, and the latest and summary tables added.
+
+The [IMF terms](https://www.imf.org/en/About/copyright-and-terms) govern this data and take precedence over our label. Their special terms for statistical data let anyone download, copy, publish and distribute it with attribution to the IMF as the source; for commercial reuse the IMF asks you to write to copyright@imf.org. The general terms also bar implying IMF endorsement and bulk downloading by automated means without permission. We label the package CC-BY-4.0 for the attribution requirement. Please credit the International Monetary Fund.
+
+## Upkeep
+
+Frozen snapshot, retrieved on 19 December 2026 (latest figures to November 2026 for some countries). The source extract and the IMF country codelist are in `archive/` with checksums in `datapackage.json`; `python3 scripts/build.py` rebuilds the three CSVs.
