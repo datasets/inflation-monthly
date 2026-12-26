@@ -9,7 +9,7 @@ Inflation is rising again around the world. Across the 162 countries with figure
 ## Data
 
 - `data/monthly.csv`: one row per country and month (about 53,000 rows): headline consumer price inflation, percentage change on the same month a year earlier.
-- `data/latest.csv`: each country's latest month and rate, highest first. For a few countries the latest figure is years old (Zimbabwe and Sudan 2023, Syria 2019), so check the month.
+- `data/latest.csv`: each country's latest month and rate, highest first. For 15 countries and territories the latest figure is from 2023 or earlier (Yemen's is from 2015, Syria's from 2019, Sudan's and Zimbabwe's from 2023), so check the month.
 - `data/summary.csv`: for each month from January 2011, how many countries reported, how many had inflation above 10%, and the median rate. Months with fewer than 150 countries reporting are left out, so the mix of countries stays comparable.
 
 Countries report with different delays, so the latest months cover fewer countries: at the time of writing about 160 have figures for June 2026 and 130 for September. Some countries' series stop years ago (Syria in 2019, Yemen in 2015). Figures are as published by the IMF, which collects them from national statistics offices; definitions and coverage of consumer price indices differ between countries.
