@@ -5,7 +5,7 @@ IRN,"Iran, Islamic Republic of",2026-10,88.66
 ZWE,Zimbabwe,2023-08,77.19
 SDN,Sudan,2023-02,63.31
 SYR,Syrian Arab Republic,2019-12,34.52
-ARG,Argentina,2026-10,33.13
+ARG,Argentina,2026-11,31.9
 RWA,Rwanda,2026-11,31.7
 TUR,"Türkiye, Republic of",2026-10,29.77
 YEM,"Yemen, Republic of",2015-12,23.91
@@ -14,27 +14,28 @@ MWI,Malawi,2026-09,19.39
 LBN,Lebanon,2026-08,16.66
 LBY,Libya,2026-09,16.65
 HTI,Haiti,2026-10,16.22
+TON,Tonga,2026-11,15.55
 NGA,Nigeria,2026-08,15.39
 ETH,"Ethiopia, The Federal Democratic Republic of",2026-08,15.09
-TON,Tonga,2026-10,14.87
+BDI,Burundi,2026-11,14.63
 COD,"Congo, Democratic Republic of the",2017-02,14.24
 MNG,Mongolia,2026-11,13.94
 EGY,"Egypt, Arab Republic of",2026-10,12.7
 UKR,Ukraine,2026-11,11.98
+FJI,"Fiji, Republic of",2026-11,11.49
 KGZ,Kyrgyz Republic,2026-06,10.98
-BDI,Burundi,2026-10,10.22
-DZA,Algeria,2026-09,10.07
 PAK,Pakistan,2026-11,9.74
-STP,"São Tomé and Príncipe, Democratic Republic of",2026-07,9.51
+DZA,Algeria,2026-10,9.42
 LKA,Sri Lanka,2026-11,9.41
 BWA,Botswana,2026-08,9.35
 KAZ,"Kazakhstan, Republic of",2026-11,9.24
-BOL,Bolivia,2026-06,9.23
 MRT,"Mauritania, Islamic Republic of",2026-08,8.98
-JAM,Jamaica,2026-09,8.57
-BGD,Bangladesh,2026-09,8.34
-AGO,Angola,2026-10,8.16
+STP,"São Tomé and Príncipe, Democratic Republic of",2026-10,8.35
+AGO,Angola,2026-11,8.05
+BGD,Bangladesh,2026-11,7.96
+BOL,Bolivia,2026-11,7.83
 LAO,Lao People's Democratic Republic,2026-10,7.68
+HND,Honduras,2026-11,7.31
 SUR,Suriname,2026-10,7.18
 PHL,Philippines,2026-09,7.16
 GMB,"Gambia, The",2025-10,7.0
@@ -44,17 +45,18 @@ MDG,"Madagascar, Republic of",2026-03,6.75
 LTU,"Lithuania, Republic of",2026-10,6.71
 KOS,"Kosovo, Republic of",2026-03,6.66
 SOM,Somalia,2026-07,6.66
+COL,Colombia,2026-11,6.62
 BIH,Bosnia and Herzegovina,2026-10,6.57
-HND,Honduras,2026-06,6.53
+ARE,United Arab Emirates,2026-06,6.52
 GNQ,"Equatorial Guinea, Republic of",2026-10,6.48
 UZB,"Uzbekistan, Republic of",2026-09,6.41
+NPL,Nepal,2026-10,6.37
 ZMB,Zambia,2026-10,6.35
 MDA,"Moldova, Republic of",2026-07,6.33
 MOZ,"Mozambique, Republic of",2026-10,6.32
 RUS,Russian Federation,2026-09,6.32
-COL,Colombia,2026-09,6.29
 IRQ,Iraq,2026-10,6.24
-FJI,"Fiji, Republic of",2026-06,6.13
+IND,India,2026-11,6.17
 ISL,Iceland,2026-10,5.9
 BGR,Bulgaria,2026-11,5.86
 GEO,Georgia,2026-11,5.85
@@ -63,7 +65,6 @@ KHM,Cambodia,2026-04,5.79
 UGA,Uganda,2026-10,5.77
 GRC,Greece,2026-10,5.74
 TUN,Tunisia,2026-09,5.63
-IND,India,2026-09,5.54
 ITA,Italy,2026-10,5.51
 AZE,"Azerbaijan, Republic of",2026-09,5.44
 MSR,"Montserrat, United Kingdom-British Overseas Territory",2025-12,5.39
@@ -71,6 +72,7 @@ GIN,Guinea,2026-05,5.38
 GHA,Ghana,2026-11,5.36
 LCA,St. Lucia,2026-06,5.36
 BTN,Bhutan,2026-10,5.32
+JAM,Jamaica,2026-11,5.27
 ABW,"Aruba, Kingdom of the Netherlands",2020-02,5.25
 ZAF,South Africa,2026-10,5.22
 MNE,Montenegro,2026-09,5.19
@@ -97,9 +99,11 @@ ARM,"Armenia, Republic of",2026-09,4.31
 NIC,Nicaragua,2026-10,4.31
 TZA,"Tanzania, United Republic of",2026-10,4.24
 EST,"Estonia, Republic of",2026-10,4.21
+GUY,Guyana,2026-11,4.21
 SWZ,"Eswatini, Kingdom of",2020-09,4.14
 PER,Peru,2026-08,4.06
 BHR,"Bahrain, Kingdom of",2026-10,4.03
+SLV,El Salvador,2026-11,4.03
 TJK,"Tajikistan, Republic of",2026-10,3.97
 COM,"Comoros, Union of the",2026-09,3.94
 MLI,Mali,2026-10,3.88
@@ -109,18 +113,14 @@ CYP,Cyprus,2026-09,3.68
 USA,United States,2026-11,3.68
 ATG,Antigua and Barbuda,2026-06,3.66
 BHS,"Bahamas, The",2026-07,3.64
-NPL,Nepal,2026-03,3.62
-SLV,El Salvador,2026-09,3.6
 GBR,United Kingdom,2026-11,3.59
 NOR,Norway,2026-10,3.57
 LSO,"Lesotho, Kingdom of",2026-10,3.55
-AUT,Austria,2026-10,3.5
 CPV,Cabo Verde,2026-10,3.49
 SLB,Solomon Islands,2026-10,3.44
 WSM,Samoa,2026-09,3.44
 POL,"Poland, Republic of",2026-10,3.41
 FRA,France,2026-10,3.4
-GUY,Guyana,2026-09,3.37
 SVN,"Slovenia, Republic of",2026-10,3.33
 NER,Niger,2026-10,3.26
 OMN,Oman,2026-09,3.17
@@ -134,6 +134,8 @@ CAN,Canada,2026-10,3.09
 PRT,Portugal,2026-07,3.04
 MKD,"North Macedonia, Republic of",2026-11,3.03
 IDN,Indonesia,2026-11,3.01
+AUT,Austria,2026-11,2.98
+MAR,Morocco,2026-11,2.95
 SXM,"Sint Maarten, Kingdom of the Netherlands",2017-12,2.95
 JOR,Jordan,2026-10,2.94
 VCT,St. Vincent and the Grenadines,2026-07,2.92
@@ -141,48 +143,46 @@ CUW,"Curaçao, Kingdom of the Netherlands",2020-02,2.85
 SRB,"Serbia, Republic of",2025-12,2.75
 KOR,"Korea, Republic of",2026-11,2.73
 PAN,Panama,2026-09,2.66
+JPN,Japan,2026-11,2.65
 LUX,Luxembourg,2026-10,2.65
 DEU,Germany,2026-11,2.61
 THA,Thailand,2026-08,2.53
 BEN,Benin,2026-10,2.51
 MLT,Malta,2026-06,2.49
 CZE,Czech Republic,2026-11,2.41
-JPN,Japan,2026-09,2.23
+HKG,"Hong Kong Special Administrative Region, People's Republic of China",2026-11,2.29
 SMR,"San Marino, Republic of",2026-07,2.23
 DNK,Denmark,2026-10,2.19
-HKG,"Hong Kong Special Administrative Region, People's Republic of China",2026-10,2.19
 KWT,Kuwait,2026-07,2.19
-ARE,United Arab Emirates,2025-12,2.05
+PRY,Paraguay,2026-11,2.15
+BRB,Barbados,2026-10,2.11
 GRD,Grenada,2026-06,2.03
 MTQ,Martinique,2018-08,1.99
 HUN,Hungary,2026-10,1.97
 DJI,Djibouti,2026-08,1.92
-MYS,Malaysia,2026-10,1.92
 CMR,Cameroon,2026-02,1.87
 SGP,Singapore,2026-10,1.87
-PRY,Paraguay,2026-09,1.72
+MYS,Malaysia,2026-11,1.85
+MDV,Maldives,2026-10,1.76
 SAU,Saudi Arabia,2026-10,1.7
 SEN,Senegal,2026-10,1.64
 GAB,Gabon,2025-12,1.6
-BRB,Barbados,2026-08,1.58
 MAC,"Macao Special Administrative Region, People's Republic of China",2026-05,1.44
 CHE,Switzerland,2026-11,1.4
 CIV,Côte d'Ivoire,2026-10,1.4
 VGB,British Virgin Islands,2017-05,1.38
 ISR,Israel,2026-11,1.35
 ECU,Ecuador,2026-07,1.32
-MDV,Maldives,2026-09,1.17
-SYC,Seychelles,2026-10,1.05
 MMR,Myanmar,2020-11,0.97
 NCL,New Caledonia,2017-01,0.93
 SWE,Sweden,2026-10,0.91
+SYC,Seychelles,2026-11,0.84
+CRI,Costa Rica,2026-11,0.78
 QAT,Qatar,2025-08,0.73
 CHN,"China, People's Republic of",2026-10,0.7
 GLP,Guadeloupe,2016-12,0.61
 TCD,Chad,2026-10,0.56
 TTO,Trinidad and Tobago,2026-07,0.56
-MAR,Morocco,2026-09,0.5
-CRI,Costa Rica,2026-09,0.34
 BRN,Brunei Darussalam,2026-10,0.31
 TLS,"Timor-Leste, Democratic Republic of",2026-11,0.16
 AFG,"Afghanistan, Islamic Republic of",2025-01,-0.84

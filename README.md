@@ -1,4 +1,4 @@
-Inflation is rising again around the world. Across the 160 countries with figures for every month from January to June 2026, the median rate went from 2.7% in January to 3.8% in May (3.7% in June), and the number of countries with inflation above 10% went from 14 to 23 (21 in June). That is still far from July 2022, when 75 countries had double-digit inflation. This dataset gives year-on-year consumer price inflation for 191 economies every month from as early as 1990, each country's latest rate, and a monthly count of countries above 10%, from the International Monetary Fund.
+Inflation is rising again around the world. Across the 162 countries with figures for every month from January to June 2026, the median rate went from 2.6% in January to 3.9% in May, then eased to 3.7% in June, and the number of countries with inflation above 10% went from 14 to 23 (21 in June). That is still far from July 2022, when 75 countries had double-digit inflation. This dataset gives year-on-year consumer price inflation for 191 economies every month from as early as 1990, each country's latest rate, and a monthly count of countries above 10%, from the International Monetary Fund.
 
 ## What stands out
 
@@ -12,7 +12,7 @@ Inflation is rising again around the world. Across the 160 countries with figure
 - `data/latest.csv`: each country's latest month and rate, highest first. For a few countries the latest figure is years old (Zimbabwe and Sudan 2023, Syria 2019), so check the month.
 - `data/summary.csv`: for each month from January 2011, how many countries reported, how many had inflation above 10%, and the median rate. Months with fewer than 150 countries reporting are left out, so the mix of countries stays comparable.
 
-Countries report with different delays, so the latest months cover fewer countries: at the time of writing about 160 have figures for June 2026 and 125 for September. Some countries' series stop years ago (Syria in 2019, Yemen in 2015). Figures are as published by the IMF, which collects them from national statistics offices; definitions and coverage of consumer price indices differ between countries.
+Countries report with different delays, so the latest months cover fewer countries: at the time of writing about 160 have figures for June 2026 and 130 for September. Some countries' series stop years ago (Syria in 2019, Yemen in 2015). Figures are as published by the IMF, which collects them from national statistics offices; definitions and coverage of consumer price indices differ between countries.
 
 ## Source and licence
 
@@ -22,4 +22,4 @@ The [IMF terms](https://www.imf.org/en/About/copyright-and-terms) govern this da
 
 ## Upkeep
 
-Frozen snapshot, retrieved on 19 December 2026 (latest figures to November 2026 for some countries). The source extract and the IMF country codelist are in `archive/` with checksums in `datapackage.json`; `python3 scripts/build.py` rebuilds the three CSVs.
+Frozen snapshot, retrieved on 26 December 2026 (latest figures to November 2026 for some countries). The source extract and the IMF country codelist are in `archive/` with checksums in `datapackage.json`; `python3 scripts/build.py` rebuilds the three CSVs.

@@ -1,7 +1,7 @@
 {
   "name": "inflation-monthly",
   "title": "Monthly Inflation by Country: Consumer Prices in 191 Economies since 1990",
-  "description": "Inflation turned up in 2026: the median rate across reporting countries rose from 2.6% in January to 3.8% in May, and the number of countries above 10% went from 14 to 23; the peak was July 2022, when 75 countries had double-digit inflation. Year-on-year consumer price inflation for 191 economies, every month from as early as 1990 to late 2026, with each country's latest rate and a monthly count of countries above 10%, from the International Monetary Fund.",
+  "description": "Inflation turned up in 2026: the median rate across reporting countries rose from 2.6% in January to 3.9% in May, and the number of countries above 10% went from 14 to 23; the peak was July 2022, when 75 countries had double-digit inflation. Year-on-year consumer price inflation for 191 economies, every month from as early as 1990 to late 2026, with each country's latest rate and a monthly count of countries above 10%, from the International Monetary Fund.",
   "status": "structured",
   "version": "2026.12.0",
   "keywords": [
@@ -28,7 +28,7 @@
     {
       "title": "International Monetary Fund, Consumer Price Index (CPI) dataset (IMF.STA:CPI), headline CPI, year-on-year percent change, monthly",
       "path": "https://data.imf.org/en/datasets/IMF.STA:CPI",
-      "version": "retrieved 2026-12-19 from https://api.imf.org/external/sdmx/2.1/data/CPI/.CPI._T.YOY_PCH_PA_PT.M?startPeriod=1990-01; archive/imf-cpi-yoy.csv sha256 e09cd82732ac99162ee8748a99350ad0f808e6f4d8b687cbe2adcb4fdec47341"
+      "version": "retrieved 2026-12-26 from https://api.imf.org/external/sdmx/2.1/data/CPI/.CPI._T.YOY_PCH_PA_PT.M?startPeriod=1990-01; archive/imf-cpi-yoy.csv sha256 9bcffcf113b7c1ae164e5350bd4948726b1ed0caf2e13d4214daaa4de9a1c5bb"
     },
     {
       "title": "IMF country codelist (CL_COUNTRY)",
@@ -37,7 +37,7 @@
   ],
   "upkeep": {
     "mode": "frozen",
-    "snapshot": "2026-12-19"
+    "snapshot": "2026-12-26"
   },
   "resources": [
     {
@@ -152,8 +152,8 @@
   "views": [
     {
       "name": "median",
-      "title": "Inflation turned up in 2026: the median country's rate rose from 2.6% in January to 3.8% in May",
-      "description": "Median year-on-year consumer price inflation across countries reporting, by month, January 2011 to June 2026, per cent (months with at least 150 countries).",
+      "title": "Inflation turned up in 2026: the median country's rate rose from 2.6% in January to 3.9% in May",
+      "description": "Median year-on-year consumer price inflation across countries reporting, by month, January 2011 to July 2026, per cent (months with at least 150 countries).",
       "resources": [
         "summary"
       ],

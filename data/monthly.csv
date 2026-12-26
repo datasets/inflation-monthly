@@ -732,6 +732,7 @@ month,iso3,country,inflation_pct
 2026-08,AGO,Angola,8.78
 2026-09,AGO,Angola,8.43
 2026-10,AGO,Angola,8.16
+2026-11,AGO,Angola,8.05
 2008-01,ALB,Albania,2.91
 2008-02,ALB,Albania,3.56
 2008-03,ALB,Albania,4.62
@@ -1162,6 +1163,12 @@ month,iso3,country,inflation_pct
 2025-10,ARE,United Arab Emirates,2.17
 2025-11,ARE,United Arab Emirates,1.61
 2025-12,ARE,United Arab Emirates,2.05
+2026-01,ARE,United Arab Emirates,2.49
+2026-02,ARE,United Arab Emirates,2.06
+2026-03,ARE,United Arab Emirates,3.67
+2026-04,ARE,United Arab Emirates,5.36
+2026-05,ARE,United Arab Emirates,6.04
+2026-06,ARE,United Arab Emirates,6.52
 2017-12,ARG,Argentina,24.8
 2018-01,ARG,Argentina,25.01
 2018-02,ARG,Argentina,25.44
@@ -1269,6 +1276,7 @@ month,iso3,country,inflation_pct
 2026-08,ARG,Argentina,33.54
 2026-09,ARG,Argentina,33.35
 2026-10,ARG,Argentina,33.13
+2026-11,ARG,Argentina,31.9
 2011-01,ARM,"Armenia, Republic of",10.29
 2011-02,ARM,"Armenia, Republic of",11.37
 2011-03,ARM,"Armenia, Republic of",11.55
@@ -2213,6 +2221,7 @@ month,iso3,country,inflation_pct
 2026-08,AUT,Austria,3.16
 2026-09,AUT,Austria,3.6
 2026-10,AUT,Austria,3.5
+2026-11,AUT,Austria,2.98
 2006-01,AZE,"Azerbaijan, Republic of",5.32
 2006-02,AZE,"Azerbaijan, Republic of",6.06
 2006-03,AZE,"Azerbaijan, Republic of",5.04
@@ -2783,7 +2792,8 @@ month,iso3,country,inflation_pct
 2026-07,BDI,Burundi,8.43
 2026-08,BDI,Burundi,8.47
 2026-09,BDI,Burundi,7.7
-2026-10,BDI,Burundi,10.22
+2026-10,BDI,Burundi,10.31
+2026-11,BDI,Burundi,14.63
 1990-01,BEL,Belgium,3.6
 1990-02,BEL,Belgium,3.38
 1990-03,BEL,Belgium,3.4
@@ -3820,6 +3830,8 @@ month,iso3,country,inflation_pct
 2026-07,BGD,Bangladesh,8.32
 2026-08,BGD,Bangladesh,8.27
 2026-09,BGD,Bangladesh,8.34
+2026-10,BGD,Bangladesh,8.27
+2026-11,BGD,Bangladesh,7.96
 1996-01,BGR,Bulgaria,31.15
 1996-02,BGR,Bulgaria,27.73
 1996-03,BGR,Bulgaria,26.18
@@ -5573,6 +5585,11 @@ month,iso3,country,inflation_pct
 2026-04,BOL,Bolivia,14.18
 2026-05,BOL,Bolivia,12.51
 2026-06,BOL,Bolivia,9.23
+2026-07,BOL,Bolivia,4.93
+2026-08,BOL,Bolivia,5.02
+2026-09,BOL,Bolivia,5.7
+2026-10,BOL,Bolivia,7.08
+2026-11,BOL,Bolivia,7.83
 1990-01,BRA,Brazil,2426.12
 1990-02,BRA,Brazil,3701.3
 1990-03,BRA,Brazil,6390.53
@@ -6200,6 +6217,8 @@ month,iso3,country,inflation_pct
 2026-06,BRB,Barbados,1.59
 2026-07,BRB,Barbados,1.5
 2026-08,BRB,Barbados,1.58
+2026-09,BRB,Barbados,2.38
+2026-10,BRB,Barbados,2.11
 2011-01,BRN,Brunei Darussalam,0.11
 2011-02,BRN,Brunei Darussalam,0.15
 2011-03,BRN,Brunei Darussalam,0.14
@@ -9953,6 +9972,8 @@ month,iso3,country,inflation_pct
 2026-07,COL,Colombia,6.03
 2026-08,COL,Colombia,6.24
 2026-09,COL,Colombia,6.29
+2026-10,COL,Colombia,6.3
+2026-11,COL,Colombia,6.62
 2011-01,COM,"Comoros, Union of the",2.68
 2011-02,COM,"Comoros, Union of the",3.21
 2011-03,COM,"Comoros, Union of the",1.38
@@ -10832,6 +10853,8 @@ month,iso3,country,inflation_pct
 2026-07,CRI,Costa Rica,-0.28
 2026-08,CRI,Costa Rica,-0.17
 2026-09,CRI,Costa Rica,0.34
+2026-10,CRI,Costa Rica,0.55
+2026-11,CRI,Costa Rica,0.78
 2001-01,CUW,"Curaçao, Kingdom of the Netherlands",3.49
 2001-02,CUW,"Curaçao, Kingdom of the Netherlands",1.72
 2001-03,CUW,"Curaçao, Kingdom of the Netherlands",1.95
@@ -13729,6 +13752,7 @@ month,iso3,country,inflation_pct
 2026-07,DZA,Algeria,7.15
 2026-08,DZA,Algeria,8.27
 2026-09,DZA,Algeria,10.07
+2026-10,DZA,Algeria,9.42
 1990-01,ECU,Ecuador,51.97
 1990-02,ECU,Ecuador,50.24
 1990-03,ECU,Ecuador,43.65
@@ -16083,6 +16107,11 @@ month,iso3,country,inflation_pct
 2026-04,FJI,"Fiji, Republic of",1.78
 2026-05,FJI,"Fiji, Republic of",3.93
 2026-06,FJI,"Fiji, Republic of",6.13
+2026-07,FJI,"Fiji, Republic of",5.72
+2026-08,FJI,"Fiji, Republic of",7.56
+2026-09,FJI,"Fiji, Republic of",6.81
+2026-10,FJI,"Fiji, Republic of",9.01
+2026-11,FJI,"Fiji, Republic of",11.49
 1990-01,FRA,France,3.43
 1990-02,FRA,France,3.36
 1990-03,FRA,France,3.31
@@ -19900,6 +19929,8 @@ month,iso3,country,inflation_pct
 2026-07,GUY,Guyana,3.94
 2026-08,GUY,Guyana,3.61
 2026-09,GUY,Guyana,3.37
+2026-10,GUY,Guyana,3.38
+2026-11,GUY,Guyana,4.21
 2005-10,HKG,"Hong Kong Special Administrative Region, People's Republic of China",1.22
 2005-11,HKG,"Hong Kong Special Administrative Region, People's Republic of China",1.21
 2005-12,HKG,"Hong Kong Special Administrative Region, People's Republic of China",1.37
@@ -20153,6 +20184,7 @@ month,iso3,country,inflation_pct
 2026-08,HKG,"Hong Kong Special Administrative Region, People's Republic of China",1.65
 2026-09,HKG,"Hong Kong Special Administrative Region, People's Republic of China",1.92
 2026-10,HKG,"Hong Kong Special Administrative Region, People's Republic of China",2.19
+2026-11,HKG,"Hong Kong Special Administrative Region, People's Republic of China",2.29
 2000-12,HND,Honduras,10.1
 2001-01,HND,Honduras,10.55
 2001-02,HND,Honduras,10.31
@@ -20454,12 +20486,17 @@ month,iso3,country,inflation_pct
 2025-10,HND,Honduras,4.85
 2025-11,HND,Honduras,5.09
 2025-12,HND,Honduras,4.98
-2026-01,HND,Honduras,4.78
-2026-02,HND,Honduras,4.04
-2026-03,HND,Honduras,5.32
-2026-04,HND,Honduras,4.7
-2026-05,HND,Honduras,4.83
+2026-01,HND,Honduras,4.91
+2026-02,HND,Honduras,4.14
+2026-03,HND,Honduras,4.63
+2026-04,HND,Honduras,6.25
+2026-05,HND,Honduras,6.79
 2026-06,HND,Honduras,6.53
+2026-07,HND,Honduras,6.27
+2026-08,HND,Honduras,6.9
+2026-09,HND,Honduras,6.97
+2026-10,HND,Honduras,7.69
+2026-11,HND,Honduras,7.31
 2006-01,HRV,"Croatia, Republic of",3.94
 2006-02,HRV,"Croatia, Republic of",3.52
 2006-03,HRV,"Croatia, Republic of",2.87
@@ -22381,6 +22418,8 @@ month,iso3,country,inflation_pct
 2026-07,IND,India,4.44
 2026-08,IND,India,4.82
 2026-09,IND,India,5.54
+2026-10,IND,India,6.09
+2026-11,IND,India,6.17
 1990-01,IRL,Ireland,4.26
 1990-02,IRL,Ireland,4.26
 1990-03,IRL,Ireland,4.26
@@ -24928,6 +24967,8 @@ month,iso3,country,inflation_pct
 2026-07,JAM,Jamaica,7.54
 2026-08,JAM,Jamaica,7.87
 2026-09,JAM,Jamaica,8.57
+2026-10,JAM,Jamaica,8.16
+2026-11,JAM,Jamaica,5.27
 2007-01,JOR,Jordan,6.35
 2007-02,JOR,Jordan,7.03
 2007-03,JOR,Jordan,7.4
@@ -25607,6 +25648,8 @@ month,iso3,country,inflation_pct
 2026-07,JPN,Japan,2.06
 2026-08,JPN,Japan,1.96
 2026-09,JPN,Japan,2.23
+2026-10,JPN,Japan,2.48
+2026-11,JPN,Japan,2.65
 2006-01,KAZ,"Kazakhstan, Republic of",7.97
 2006-02,KAZ,"Kazakhstan, Republic of",8.94
 2006-03,KAZ,"Kazakhstan, Republic of",9.16
@@ -31428,6 +31471,8 @@ month,iso3,country,inflation_pct
 2026-07,MAR,Morocco,-0.59
 2026-08,MAR,Morocco,-0.33
 2026-09,MAR,Morocco,0.5
+2026-10,MAR,Morocco,1.92
+2026-11,MAR,Morocco,2.95
 1992-01,MDA,"Moldova, Republic of",623.35
 1992-02,MDA,"Moldova, Republic of",745.3
 1992-03,MDA,"Moldova, Republic of",877.51
@@ -32597,6 +32642,7 @@ month,iso3,country,inflation_pct
 2026-07,MDV,Maldives,2.31
 2026-08,MDV,Maldives,0.76
 2026-09,MDV,Maldives,1.17
+2026-10,MDV,Maldives,1.76
 1990-01,MEX,Mexico,22.48
 1990-02,MEX,Mexico,23.57
 1990-03,MEX,Mexico,24.4
@@ -36074,6 +36120,7 @@ month,iso3,country,inflation_pct
 2026-08,MYS,Malaysia,1.93
 2026-09,MYS,Malaysia,1.78
 2026-10,MYS,Malaysia,1.92
+2026-11,MYS,Malaysia,1.85
 2006-01,NAM,Namibia,4.06
 2006-02,NAM,Namibia,3.89
 2006-03,NAM,Namibia,4.2
@@ -38202,6 +38249,13 @@ month,iso3,country,inflation_pct
 2026-01,NPL,Nepal,2.42
 2026-02,NPL,Nepal,3.25
 2026-03,NPL,Nepal,3.62
+2026-04,NPL,Nepal,4.47
+2026-05,NPL,Nepal,5.04
+2026-06,NPL,Nepal,5.22
+2026-07,NPL,Nepal,5.14
+2026-08,NPL,Nepal,5.96
+2026-09,NPL,Nepal,6.34
+2026-10,NPL,Nepal,6.37
 2011-01,NRU,"Naoero, Republic of",4.01
 2011-02,NRU,"Naoero, Republic of",-1.1
 2011-03,NRU,"Naoero, Republic of",0.0
@@ -40496,6 +40550,8 @@ month,iso3,country,inflation_pct
 2026-07,PRY,Paraguay,1.58
 2026-08,PRY,Paraguay,1.51
 2026-09,PRY,Paraguay,1.72
+2026-10,PRY,Paraguay,1.73
+2026-11,PRY,Paraguay,2.15
 2011-01,QAT,Qatar,2.04
 2011-02,QAT,Qatar,2.02
 2011-03,QAT,Qatar,1.29
@@ -43464,6 +43520,8 @@ month,iso3,country,inflation_pct
 2026-07,SLV,El Salvador,2.48
 2026-08,SLV,El Salvador,3.2
 2026-09,SLV,El Salvador,3.6
+2026-10,SLV,El Salvador,3.91
+2026-11,SLV,El Salvador,4.03
 2011-01,SMR,"San Marino, Republic of",3.41
 2011-02,SMR,"San Marino, Republic of",3.01
 2011-03,SMR,"San Marino, Republic of",2.93
@@ -44309,54 +44367,54 @@ month,iso3,country,inflation_pct
 2019-10,STP,"São Tomé and Príncipe, Democratic Republic of",4.83
 2019-11,STP,"São Tomé and Príncipe, Democratic Republic of",6.75
 2019-12,STP,"São Tomé and Príncipe, Democratic Republic of",7.72
-2020-01,STP,"São Tomé and Príncipe, Democratic Republic of",8.96
-2020-02,STP,"São Tomé and Príncipe, Democratic Republic of",8.09
-2020-03,STP,"São Tomé and Príncipe, Democratic Republic of",8.12
-2020-04,STP,"São Tomé and Príncipe, Democratic Republic of",9.59
-2020-05,STP,"São Tomé and Príncipe, Democratic Republic of",10.0
-2020-06,STP,"São Tomé and Príncipe, Democratic Republic of",10.08
-2020-07,STP,"São Tomé and Príncipe, Democratic Republic of",10.19
-2020-08,STP,"São Tomé and Príncipe, Democratic Republic of",10.0
-2020-09,STP,"São Tomé and Príncipe, Democratic Republic of",10.77
-2020-10,STP,"São Tomé and Príncipe, Democratic Republic of",11.83
-2020-11,STP,"São Tomé and Príncipe, Democratic Republic of",10.77
-2020-12,STP,"São Tomé and Príncipe, Democratic Republic of",9.3
-2021-01,STP,"São Tomé and Príncipe, Democratic Republic of",8.13
-2021-02,STP,"São Tomé and Príncipe, Democratic Republic of",8.26
-2021-03,STP,"São Tomé and Príncipe, Democratic Republic of",9.1
-2021-04,STP,"São Tomé and Príncipe, Democratic Republic of",7.35
-2021-05,STP,"São Tomé and Príncipe, Democratic Republic of",6.83
-2021-06,STP,"São Tomé and Príncipe, Democratic Republic of",6.42
-2021-07,STP,"São Tomé and Príncipe, Democratic Republic of",6.92
-2021-08,STP,"São Tomé and Príncipe, Democratic Republic of",8.8
-2021-09,STP,"São Tomé and Príncipe, Democratic Republic of",9.06
-2021-10,STP,"São Tomé and Príncipe, Democratic Republic of",8.38
-2021-11,STP,"São Tomé and Príncipe, Democratic Republic of",8.83
-2021-12,STP,"São Tomé and Príncipe, Democratic Republic of",9.49
-2022-01,STP,"São Tomé and Príncipe, Democratic Republic of",10.46
-2022-02,STP,"São Tomé and Príncipe, Democratic Republic of",12.08
-2022-03,STP,"São Tomé and Príncipe, Democratic Republic of",12.75
-2022-04,STP,"São Tomé and Príncipe, Democratic Republic of",14.34
-2022-05,STP,"São Tomé and Príncipe, Democratic Republic of",14.92
-2022-06,STP,"São Tomé and Príncipe, Democratic Republic of",16.68
-2022-07,STP,"São Tomé and Príncipe, Democratic Republic of",18.5
-2022-08,STP,"São Tomé and Príncipe, Democratic Republic of",19.45
-2022-09,STP,"São Tomé and Príncipe, Democratic Republic of",21.9
-2022-10,STP,"São Tomé and Príncipe, Democratic Republic of",23.49
-2022-11,STP,"São Tomé and Príncipe, Democratic Republic of",24.6
-2022-12,STP,"São Tomé and Príncipe, Democratic Republic of",25.18
-2023-01,STP,"São Tomé and Príncipe, Democratic Republic of",25.62
-2023-02,STP,"São Tomé and Príncipe, Democratic Republic of",23.56
-2023-03,STP,"São Tomé and Príncipe, Democratic Republic of",22.87
-2023-04,STP,"São Tomé and Príncipe, Democratic Republic of",21.82
-2023-05,STP,"São Tomé and Príncipe, Democratic Republic of",23.3
-2023-06,STP,"São Tomé and Príncipe, Democratic Republic of",25.45
-2023-07,STP,"São Tomé and Príncipe, Democratic Republic of",24.33
-2023-08,STP,"São Tomé and Príncipe, Democratic Republic of",21.31
-2023-09,STP,"São Tomé and Príncipe, Democratic Republic of",18.38
-2023-10,STP,"São Tomé and Príncipe, Democratic Republic of",17.06
-2023-11,STP,"São Tomé and Príncipe, Democratic Republic of",16.7
-2023-12,STP,"São Tomé and Príncipe, Democratic Republic of",17.15
+2020-01,STP,"São Tomé and Príncipe, Democratic Republic of",9.01
+2020-02,STP,"São Tomé and Príncipe, Democratic Republic of",8.13
+2020-03,STP,"São Tomé and Príncipe, Democratic Republic of",8.17
+2020-04,STP,"São Tomé and Príncipe, Democratic Republic of",9.65
+2020-05,STP,"São Tomé and Príncipe, Democratic Republic of",10.06
+2020-06,STP,"São Tomé and Príncipe, Democratic Republic of",10.14
+2020-07,STP,"São Tomé and Príncipe, Democratic Republic of",10.24
+2020-08,STP,"São Tomé and Príncipe, Democratic Republic of",10.06
+2020-09,STP,"São Tomé and Príncipe, Democratic Republic of",10.82
+2020-10,STP,"São Tomé and Príncipe, Democratic Republic of",11.9
+2020-11,STP,"São Tomé and Príncipe, Democratic Republic of",10.83
+2020-12,STP,"São Tomé and Príncipe, Democratic Republic of",9.36
+2021-01,STP,"São Tomé and Príncipe, Democratic Republic of",8.15
+2021-02,STP,"São Tomé and Príncipe, Democratic Republic of",8.28
+2021-03,STP,"São Tomé and Príncipe, Democratic Republic of",9.11
+2021-04,STP,"São Tomé and Príncipe, Democratic Republic of",7.37
+2021-05,STP,"São Tomé and Príncipe, Democratic Republic of",6.84
+2021-06,STP,"São Tomé and Príncipe, Democratic Republic of",6.43
+2021-07,STP,"São Tomé and Príncipe, Democratic Republic of",6.93
+2021-08,STP,"São Tomé and Príncipe, Democratic Republic of",8.83
+2021-09,STP,"São Tomé and Príncipe, Democratic Republic of",9.08
+2021-10,STP,"São Tomé and Príncipe, Democratic Republic of",8.4
+2021-11,STP,"São Tomé and Príncipe, Democratic Republic of",8.77
+2021-12,STP,"São Tomé and Príncipe, Democratic Republic of",9.51
+2022-01,STP,"São Tomé and Príncipe, Democratic Republic of",10.48
+2022-02,STP,"São Tomé and Príncipe, Democratic Republic of",12.1
+2022-03,STP,"São Tomé and Príncipe, Democratic Republic of",12.77
+2022-04,STP,"São Tomé and Príncipe, Democratic Republic of",14.36
+2022-05,STP,"São Tomé and Príncipe, Democratic Republic of",14.94
+2022-06,STP,"São Tomé and Príncipe, Democratic Republic of",16.7
+2022-07,STP,"São Tomé and Príncipe, Democratic Republic of",18.53
+2022-08,STP,"São Tomé and Príncipe, Democratic Republic of",19.47
+2022-09,STP,"São Tomé and Príncipe, Democratic Republic of",21.93
+2022-10,STP,"São Tomé and Príncipe, Democratic Republic of",23.53
+2022-11,STP,"São Tomé and Príncipe, Democratic Republic of",24.73
+2022-12,STP,"São Tomé and Príncipe, Democratic Republic of",25.21
+2023-01,STP,"São Tomé and Príncipe, Democratic Republic of",25.52
+2023-02,STP,"São Tomé and Príncipe, Democratic Republic of",23.46
+2023-03,STP,"São Tomé and Príncipe, Democratic Republic of",22.77
+2023-04,STP,"São Tomé and Príncipe, Democratic Republic of",21.71
+2023-05,STP,"São Tomé and Príncipe, Democratic Republic of",23.19
+2023-06,STP,"São Tomé and Príncipe, Democratic Republic of",25.35
+2023-07,STP,"São Tomé and Príncipe, Democratic Republic of",24.22
+2023-08,STP,"São Tomé and Príncipe, Democratic Republic of",21.2
+2023-09,STP,"São Tomé and Príncipe, Democratic Republic of",18.27
+2023-10,STP,"São Tomé and Príncipe, Democratic Republic of",16.95
+2023-11,STP,"São Tomé and Príncipe, Democratic Republic of",16.58
+2023-12,STP,"São Tomé and Príncipe, Democratic Republic of",17.03
 2024-01,STP,"São Tomé and Príncipe, Democratic Republic of",17.02
 2024-02,STP,"São Tomé and Príncipe, Democratic Republic of",18.49
 2024-03,STP,"São Tomé and Príncipe, Democratic Republic of",18.92
@@ -44388,6 +44446,9 @@ month,iso3,country,inflation_pct
 2026-05,STP,"São Tomé and Príncipe, Democratic Republic of",9.16
 2026-06,STP,"São Tomé and Príncipe, Democratic Republic of",9.65
 2026-07,STP,"São Tomé and Príncipe, Democratic Republic of",9.51
+2026-08,STP,"São Tomé and Príncipe, Democratic Republic of",9.43
+2026-09,STP,"São Tomé and Príncipe, Democratic Republic of",8.28
+2026-10,STP,"São Tomé and Príncipe, Democratic Republic of",8.35
 2006-01,SUR,Suriname,13.41
 2006-02,SUR,Suriname,14.65
 2006-03,SUR,Suriname,14.69
@@ -46429,6 +46490,7 @@ month,iso3,country,inflation_pct
 2026-08,SYC,Seychelles,0.93
 2026-09,SYC,Seychelles,1.22
 2026-10,SYC,Seychelles,1.05
+2026-11,SYC,Seychelles,0.84
 2011-01,SYR,Syrian Arab Republic,7.13
 2011-02,SYR,Syrian Arab Republic,4.22
 2011-03,SYR,Syrian Arab Republic,2.74
@@ -48012,6 +48074,7 @@ month,iso3,country,inflation_pct
 2026-08,TON,Tonga,11.9
 2026-09,TON,Tonga,12.02
 2026-10,TON,Tonga,14.87
+2026-11,TON,Tonga,15.55
 2001-01,TTO,Trinidad and Tobago,4.79
 2001-02,TTO,Trinidad and Tobago,6.12
 2001-03,TTO,Trinidad and Tobago,5.98
