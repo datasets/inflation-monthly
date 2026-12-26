@@ -2,7 +2,7 @@ Inflation is rising again around the world. Across the 162 countries with figure
 
 ## What stands out
 
-- **2026 has reversed the post-2022 fall.** Between March and September 2026 inflation rose in the US (3.3% to 3.7%), Germany (2.7% to 3.3%) and India (3.4% to 5.5%); Pakistan's reached 11% in June.
+- **Inflation turned back up in 2026.** Between March and September 2026 inflation rose in the US (3.3% to 3.7%), Germany (2.7% to 3.3%) and India (3.4% to 5.5%); Pakistan's peaked at 12% in May.
 - **Venezuela has the highest rate**, 377% in October 2026, followed by South Sudan (134%, May 2025, its latest figure) and Iran (89%).
 - **Double-digit inflation was rarest in early 2014**, when 10 of 185 countries had it.
 
